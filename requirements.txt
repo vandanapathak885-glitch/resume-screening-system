@@ -1,0 +1,8 @@
+streamlit>=1.46
+plotly
+pandas
+scikit-learn==1.10.0
+joblib
+pypdf
+python-docx
+fpdf2
